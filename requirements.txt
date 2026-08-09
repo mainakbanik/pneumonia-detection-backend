@@ -1,0 +1,6 @@
+flask==2.2.2           # A micro web framework for Python.
+gunicorn==20.1.0       # A Python WSGI HTTP server for Unix.
+tensorflow-cpu==2.20.0 # An open-source machine learning framework. Restricted to CPU
+pillow==10.2.0         # The friendly Python Imaging Library (PIL) fork.
+numpy==1.26.4          # A fundamental package for numerical computing in Python.
+werkzeug==2.2.3        # A comprehensive WSGI web application library.

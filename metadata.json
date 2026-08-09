@@ -1,0 +1,9 @@
+{
+  "model_name": "CNN \u2014 hybrid_weight",
+  "clinical_threshold": 0.2215518057346344,
+  "img_size": 224,
+  "label_scheme": {
+    "0": "Normal",
+    "1": "Pneumonia"
+  }
+}
